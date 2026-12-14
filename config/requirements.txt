@@ -1,2 +1,2 @@
 streamlit==1.68.0
-google-genai==3.8.0
+google-genai==3.9.0
